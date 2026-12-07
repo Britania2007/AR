@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="general_vuforia_rgb" size="0.200000 0.200000" />
+    <ImageTarget name="coralreef" size="0.200000 0.200000" />
+    <ImageTarget name="seahorse" size="0.200000 0.200000" />
+    <ImageTarget name="reefshark" size="0.200000 0.200000" />
+    <ImageTarget name="stringray" size="0.200000 0.200000" />
+    <ImageTarget name="jellyfish" size="0.200000 0.200000" />
+    <ImageTarget name="starfish" size="0.200000 0.200000" />
+    <ImageTarget name="octopus" size="0.200000 0.200000" />
+    <ImageTarget name="dolphin" size="0.200000 0.200000" />
+    <ImageTarget name="seaturtle" size="0.200000 0.200000" />
+    <ImageTarget name="clownfish_vuforia" size="0.100000 0.100000" />
+  </Tracking>
+</QCARConfig>

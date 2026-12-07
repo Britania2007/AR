@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "key": "Clownfish",
+      "namaIndonesia": "Ikan badut",
+      "namaIlmiah": "Amphiprion ocellaris",
+      "deskripsi": "Ikan kecil berwarna oranye dengan pita putih yang hidup berdampingan dengan anemon laut. Lendir di kulitnya membantu melindunginya dari sengatan anemon.",
+      "habitat": "Terumbu karang perairan hangat Indo-Pasifik; berlindung di anemon laut.",
+      "faktaMenarik": "Dalam satu kelompok, betina adalah yang terbesar; jika ia hilang, jantan dominan dapat berubah menjadi betina.",
+      "ancaman": "Kerusakan terumbu karang dan pemutihan anemon, serta penangkapan untuk perdagangan akuarium.",
+      "caraMelindungi": "Hindari membeli ikan hias hasil tangkapan liar dan jaga terumbu karang.",
+      "statusIUCN": "Risiko Rendah (LC)",
+      "sumber": "https://www.fishbase.se/summary/6509 ; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/amphiprion-ocellaris"
+    },
+    {
+      "key": "SeaTurtle",
+      "namaIndonesia": "Penyu hijau",
+      "namaIlmiah": "Chelonia mydas",
+      "deskripsi": "Reptil laut bertempurung yang menjelajah samudra luas. Penyu hijau dewasa terutama memakan lamun dan alga.",
+      "habitat": "Perairan tropis dan subtropis: padang lamun, terumbu, dan pantai berpasir untuk bertelur.",
+      "faktaMenarik": "Betina naik ke pantai untuk bertelur, dan banyak penyu kembali ke wilayah tempat ia menetas.",
+      "ancaman": "Sampah plastik, terjerat alat tangkap, perburuan telur, dan hilangnya pantai peneluran.",
+      "caraMelindungi": "Kurangi plastik sekali pakai, jaga kebersihan pantai, jangan mengambil telur atau membeli produk penyu.",
+      "statusIUCN": "Risiko Rendah (LC)",
+      "sumber": "https://iucn.org/press-release/202510/arctic-seals-threatened-climate-change-birds-decline-globally-iucn-red-list ; https://www.oceanicsociety.org/news-and-announcements/green-sea-turtle-status-improvement-2025/"
+    },
+    {
+      "key": "Dolphin",
+      "namaIndonesia": "Lumba-lumba hidung botol",
+      "namaIlmiah": "Tursiops truncatus",
+      "deskripsi": "Mamalia laut yang cerdas dan sosial, hidup berkelompok dan bernapas dengan paru-paru melalui lubang di kepalanya.",
+      "habitat": "Perairan pesisir dan laut lepas, dari wilayah tropis hingga beriklim sedang.",
+      "faktaMenarik": "Menggunakan bunyi klik (ekolokasi) untuk mencari mangsa dan mengenali sekitarnya.",
+      "ancaman": "Terjerat alat tangkap, pencemaran laut, dan kebisingan kapal.",
+      "caraMelindungi": "Dukung perikanan yang bertanggung jawab dan wisata satwa yang etis.",
+      "statusIUCN": "Risiko Rendah (LC)",
+      "sumber": "https://pacific-cetaceans.cms.int/fr/taxonomy/term/5578 ; https://www.cms.int/fr/taxonomy/term/5578"
+    },
+    {
+      "key": "Octopus",
+      "namaIndonesia": "Gurita",
+      "namaIlmiah": "Octopus vulgaris",
+      "deskripsi": "Moluska bertubuh lunak dengan delapan lengan, dikenal cerdas dan pandai berkamuflase.",
+      "habitat": "Dasar laut berbatu dan celah terumbu di perairan dangkal.",
+      "faktaMenarik": "Gurita memiliki tiga jantung dan dapat mengubah warna serta tekstur kulitnya.",
+      "ancaman": "Penangkapan berlebihan dan kerusakan habitat.",
+      "caraMelindungi": "Jaga ekosistem terumbu dan pilih hasil laut secara bertanggung jawab.",
+      "statusIUCN": "Risiko Rendah (LC)",
+      "sumber": "https://www.sealifebase.se/summary/speciessummary.php?id=58190 ; https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-octopus/"
+    },
+    {
+      "key": "Starfish",
+      "namaIndonesia": "Bintang laut biru",
+      "namaIlmiah": "Linckia laevigata",
+      "deskripsi": "Hewan berkulit duri (Echinodermata) dengan lima lengan, bergerak perlahan di dasar laut dengan kaki tabung.",
+      "habitat": "Terumbu karang dangkal dan dasar berpasir di Indo-Pasifik.",
+      "faktaMenarik": "Bintang laut bukan ikan, dan dapat menumbuhkan kembali lengan yang hilang.",
+      "ancaman": "Perubahan lingkungan, gangguan habitat, dan pengambilan untuk suvenir.",
+      "caraMelindungi": "Jangan mengambil biota dari alam atau merusak habitat.",
+      "statusIUCN": "Belum Dievaluasi (NE)",
+      "sumber": "https://www.sealifebase.se/summary/86699 ; https://mabida.upmin.edu.ph/explore/details/373"
+    },
+    {
+      "key": "Jellyfish",
+      "namaIndonesia": "Ubur-ubur bulan",
+      "namaIlmiah": "Aurelia aurita",
+      "deskripsi": "Hewan bertubuh lunak seperti payung dengan tentakel pendek, bergerak dengan denyutan tubuhnya.",
+      "habitat": "Perairan pesisir hangat dan beriklim sedang di berbagai belahan dunia.",
+      "faktaMenarik": "Ubur-ubur tidak memiliki otak maupun jantung.",
+      "ancaman": "Pencemaran dan perubahan kondisi laut; dampaknya berbeda tiap spesies dan wilayah.",
+      "caraMelindungi": "Jaga kualitas air dan jangan membuang sampah ke laut.",
+      "statusIUCN": "Belum Dievaluasi (NE)",
+      "sumber": "https://sealifebase.se/summary/SpeciesSummary.php?id=44404 ; https://animaldiversity.org/accounts/Aurelia_aurita"
+    },
+    {
+      "key": "Stingray",
+      "namaIndonesia": "Pari bintik biru",
+      "namaIlmiah": "Taeniura lymma",
+      "deskripsi": "Ikan bertulang rawan bertubuh pipih dengan sirip dada lebar, sering meluncur di dekat dasar pasir.",
+      "habitat": "Perairan dangkal berpasir dan terumbu di Indo-Pasifik.",
+      "faktaMenarik": "Ikan pari berkerabat dekat dengan hiu; keduanya berangka tulang rawan.",
+      "ancaman": "Tangkapan sampingan, penangkapan, dan kerusakan habitat.",
+      "caraMelindungi": "Dukung praktik perikanan yang mengurangi tangkapan sampingan.",
+      "statusIUCN": "Risiko Rendah (LC)",
+      "sumber": "https://fish.gov.au/docs/SharkReport/2023_FRDC_Taeniura_lymma_Final.pdf ; https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bluespotted-ribbontail-ray"
+    },
+    {
+      "key": "ReefShark",
+      "namaIndonesia": "Hiu sirip hitam",
+      "namaIlmiah": "Carcharhinus melanopterus",
+      "deskripsi": "Hiu karang berukuran sedang yang berperan sebagai predator penjaga keseimbangan ekosistem terumbu.",
+      "habitat": "Perairan dangkal terumbu karang dan laguna di Indo-Pasifik.",
+      "faktaMenarik": "Dikenali dari ujung sirip yang berwarna hitam.",
+      "ancaman": "Penangkapan berlebihan, perdagangan produk hiu, dan rusaknya terumbu karang.",
+      "caraMelindungi": "Dukung kawasan konservasi dan produk perikanan yang bertanggung jawab.",
+      "statusIUCN": "Rentan (VU)",
+      "sumber": "https://www.fishbase.se/summary/877 ; https://fish.gov.au/docs/SharkReport/2023_FRDC_Carcharhinus_melanopterus_final.pdf"
+    },
+    {
+      "key": "Seahorse",
+      "namaIndonesia": "Kuda laut kuning",
+      "namaIlmiah": "Hippocampus kuda",
+      "deskripsi": "Ikan kecil yang berenang tegak, ekornya melilit lamun atau karang untuk berpegangan.",
+      "habitat": "Padang lamun, mangrove, muara, dan terumbu perairan dangkal.",
+      "faktaMenarik": "Kuda laut jantan yang mengandung telur dalam kantong pengeraman.",
+      "ancaman": "Perdagangan, tangkapan sampingan, dan hilangnya padang lamun.",
+      "caraMelindungi": "Jaga padang lamun dan jangan membeli kuda laut kering.",
+      "statusIUCN": "Rentan (VU)",
+      "sumber": "https://iucn-seahorse.org/most-vulnerable ; https://costarica.inaturalist.org/projects/iseahorse/assessments/464-hippocampus-kuda"
+    },
+    {
+      "key": "CoralReef",
+      "namaIndonesia": "Terumbu karang",
+      "namaIlmiah": "Ordo Scleractinia (karang batu)",
+      "deskripsi": "Ekosistem yang dibangun oleh koloni hewan karang kecil (polip) dan menjadi tempat hidup banyak biota laut.",
+      "habitat": "Perairan dangkal yang hangat dan jernih di wilayah tropis.",
+      "faktaMenarik": "Terumbu menutupi kurang dari 1% dasar laut, tetapi menopang sekitar seperempat spesies laut.",
+      "ancaman": "Kenaikan suhu laut (pemutihan karang), polusi, dan penangkapan ikan yang merusak.",
+      "caraMelindungi": "Kurangi emisi, jangan menginjak atau mengambil karang, jangan membuang sampah ke laut.",
+      "statusIUCN": "Dinilai per spesies; 44% karang pembentuk terumbu terancam punah",
+      "sumber": "https://www.iucn.org/press-release/202610/nearly-half-reef-building-coral-species-face-elevated-relative-risk-extinction"
+    }
+  ]
+}
